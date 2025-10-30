@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 3px solid black;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+.logo {
+  height: 32px;
+  width: 32px;
+  background-color: white;
+}
+
+section {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.effect {
+  transition-property: scale;
+  transition-duration: 5ms;
+  transition-timing-function: ease-out;
+  border: 1px solid black;
+  width: inherit;
+}
+
+.effect:hover {
+  scale: 1.5;
+}
+
+.rotateCard {
+  width: 100px;
+  border: 2px solid lightgray;
+  padding: 10px;
+  border-radius: 20px;
+
+  animation-name: rotate;
+  animation-duration: 3s;
+  animation-timing-function: ease-in;
+  animation-delay: 0.5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+.animationsCard {
+  transition: transform 0.3s ease;
+  transform: translateY(20px);
+  animation: fadeUp 2s ease forwards;
+  color: green;
+  border: 1px solid lightgray;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animationsCard:hover {
+  animation: shake 0.8s infinite;
+  display: inline-block;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(0, 0);
+  }
+  10% {
+    transform: translate(-2px, -2px) rotate(-1deg);
+  }
+  20% {
+    transform: translate(2px, 2px) rotate(1deg);
+  }
+  30% {
+    transform: translate(-2px, -2px) rotate(-1deg);
+  }
+  40% {
+    transform: translate(2px, 2px) rotate(1deg);
+  }
+  50% {
+    transform: translate(-2px, -2px) rotate(-1deg);
+  }
+  60% {
+    transform: translate(2px, 2px) rotate(1deg);
+  }
+  70% {
+    transform: translate(-2px, -2px) rotate(-1deg);
+  }
+  80% {
+    transform: translate(2px, 2px) rotate(1deg);
+  }
+  90% {
+    transform: translate(-2px, -2px) rotate(-1deg);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
